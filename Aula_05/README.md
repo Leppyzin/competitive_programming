@@ -62,7 +62,7 @@
 
    #### 6.4 - (While-For) [Beecrowd 2297 - Bafo](https://judge.beecrowd.com/pt/problems/view/2297) - [Solucão For](https://github.com/Leppyzin/competitive_programming/blob/main/Aula_05/Exerc%C3%ADcios/Beecrowd_2297.c)
    
-   #### 6.5 - (For) [Beecrowd 3058 - Supermercado](https://judge.beecrowd.com/pt/problems/view/3058) - [Solucão]()
+   #### 6.5 - (For) [Beecrowd 3058 - Supermercado](https://judge.beecrowd.com/pt/problems/view/3058) - [Solucão](https://github.com/Leppyzin/competitive_programming/blob/main/Aula_05/Exerc%C3%ADcios/beecrowd_3058.c)
 
    #### 6.6 - (For) [Beecrowd 1366 - Sticks Game](https://judge.beecrowd.com/pt/problems/view/1366) - [Solucão](https://github.com/Leppyzin/competitive_programming/blob/main/Aula_05/Exerc%C3%ADcios/beecrowd_1366.c)
 
