@@ -58,7 +58,7 @@
 
    #### 6.2 - (While) [Beecrowd 1247 - Coast Guard](https://judge.beecrowd.com/pt/problems/view/1247) - [Solucão]()
 
-   #### 6.3 - (While) [Beecrowd 3214 - Refrigerante](https://judge.beecrowd.com/pt/problems/view/3214) - [Solucão]()
+   #### 6.3 - (While) [Beecrowd 3214 - Refrigerante](https://judge.beecrowd.com/pt/problems/view/3214) - [Solucão](github.com/Leppyzin/competitive_programming/blob/main/Aula_05/Exercícios/beecrowd_3214.c)
 
    #### 6.4 - (While-For) [Beecrowd 2297 - Bafo](https://judge.beecrowd.com/pt/problems/view/2297) - [Solucão For](https://github.com/Leppyzin/competitive_programming/blob/main/Aula_05/Exerc%C3%ADcios/Beecrowd_2297.c)
    
