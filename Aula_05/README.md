@@ -56,7 +56,7 @@
 
    #### 6.1 - (While) [Beecrowd 1585 - Making Kites](https://judge.beecrowd.com/pt/problems/view/1585) - [Solucão](https://github.com/Leppyzin/competitive_programming/blob/main/Aula_05/Exerc%C3%ADcios/Beecrowd_1585.c)
 
-   #### 6.2 - (While) [Beecrowd 1247 - Coast Guard](https://judge.beecrowd.com/pt/problems/view/1247) - [Solucão]()
+   #### 6.2 - (While) [Beecrowd 1247 - Coast Guard](https://judge.beecrowd.com/pt/problems/view/1247) - [Solucão](https://github.com/Leppyzin/competitive_programming/blob/main/Aula_05/Exerc%C3%ADcios/beecrowd_1247.c)
 
    #### 6.3 - (While) [Beecrowd 3214 - Refrigerante](https://judge.beecrowd.com/pt/problems/view/3214) - [Solucão](github.com/Leppyzin/competitive_programming/blob/main/Aula_05/Exercícios/beecrowd_3214.c)
 
